@@ -1,0 +1,4 @@
+interface:
+  display_name: "WishPet Studio 跨平台桌宠定制工作室"
+  short_description: "从客户愿望出发，为 Windows 和 macOS 桌宠接单、设计、开发、验收与交付"
+  default_prompt: "用 $windows-desktop-pet 进入许愿接单模式，根据我的愿望、参考素材与目标平台生成定制需求方案。"

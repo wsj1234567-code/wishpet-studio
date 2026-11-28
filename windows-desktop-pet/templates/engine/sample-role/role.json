@@ -1,0 +1,9 @@
+{
+  "name": "示例桌宠",
+  "window": {"height": 150, "tray": true, "topmost": true},
+  "animations": {
+    "idle": {"frames": ["idle-1.png", "idle-2.png"], "duration_ms": [850, 170], "loop": true},
+    "happy": {"frames": ["happy.png"], "duration_ms": 500, "loop": false}
+  },
+  "events": {"click": "happy"}
+}
